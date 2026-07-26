@@ -148,8 +148,8 @@ These conditions will be tested within the project environment rather than modif
 ## 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/Piyush-Sunori/WEB-INTEGRITY-SYSTEM.git
+cd Web-Integrity-System
 ```
 
 Replace the values above with the actual repository URL and folder name.
