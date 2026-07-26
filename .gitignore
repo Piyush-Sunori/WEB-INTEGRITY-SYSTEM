@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# virtual environment
+venv/
+
+# API key file
+.env
+
+# Python cache
+__pycache__/
+backend/__pycache__
