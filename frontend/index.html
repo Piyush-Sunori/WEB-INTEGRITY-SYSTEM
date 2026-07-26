@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIRST Ranking Engine</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  
+  <!-- HERO / INTRODUCTION SECTION -->
+  <section class="hero" id="home">
+    <h1>Web Integrity Intelligence System</h1>
+  
+    <p style="font-size: 15px;">
+      This system bypasses simple search popularity logic and mathematically evaluates 
+      Top 30 search results using <br> O(N * V) <strong>TF-IDF Vector Relevance</strong> and O(I * N²) <strong>Simulated Graph PageRank Authority</strong>.
+    </p>
+
+    <!-- BOUNCING SCROLL DOWN INDICATOR -->
+    <a href="#search" class="scroll-indicator">
+      &#x2193;
+    </a>
+  </section>
+
+
+  <!-- SEARCH AND RESULTS SECTION -->
+  <section class="search-section" id="search">
+    
+    <div class="search-header">
+      <h2>AIRST Scoring Engine</h2>
+      <p>Evaluate live links for Authority, Integrity, Relevance, Safety, and Trust.</p>
+    </div>
+
+    <!-- SEARCH INPUT PANEL -->
+    <div class="search-box">
+      <input
+        id="queryInput"
+        type="text"
+        placeholder="Enter search query (e.g. Best computer architecture)"
+      />
+      <select id="domainSelect">
+        <option>All Domains</option>
+        <option>Technology</option>
+        <option>Education</option>
+        <option>Medical</option>
+      </select>
+      <button id="searchBtn">Calculate Integrity (Search)</button>
+      <div id="searchError" style="grid-column: 1 / -1; color: #fca5a5; font-size: 14px; text-align: left; display: none; margin-top: -5px; padding-left: 4px;"></div>
+    </div>
+
+    <!-- INFO STRIP -->
+    <div class="info-strip">
+      <div><strong>Mathematical Models:</strong> TF-IDF + PageRank</div>
+      <div><strong>Batch Parsing:</strong> Top 30 Live Results</div>
+      <div><strong>Scale:</strong> 0–100 Weighted Output</div>
+    </div>
+
+    <!-- RESULTS SECTION -->
+    <div class="results" id="resultsSection" style="display:none;">
+      <!-- Results injected by app.js -->
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="page-footer">
+    <p>
+      Backend: Python (FastAPI) · Scoring: Matrix Generation + TF-IDF Cosine Math
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
